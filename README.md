@@ -20,6 +20,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3904-smallest-stable-index-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -73,6 +74,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0013-roman-to-integer](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0013-roman-to-integer) |
 | [0836-rectangle-overlap](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3871-count-commas-in-range-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3871-count-commas-in-range-ii) |
 ## Recursion
 |  |
@@ -128,6 +130,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
@@ -160,6 +163,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | ------- |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Combinatorics
 |  |
 | ------- |
