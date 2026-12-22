@@ -48,6 +48,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0013-roman-to-integer](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0013-roman-to-integer) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3483-unique-3-digit-even-numbers](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -125,6 +127,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0016-3sum-closest](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0016-3sum-closest) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
 | ------- |
@@ -156,6 +159,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Combinatorics
 |  |
 | ------- |
@@ -176,4 +180,8 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
