@@ -74,6 +74,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0009-palindrome-number](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -191,4 +192,8 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
