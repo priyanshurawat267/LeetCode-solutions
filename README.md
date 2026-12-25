@@ -76,6 +76,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0012-integer-to-roman](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -143,6 +144,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
@@ -176,6 +178,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Li Chao Tree
 |  |
@@ -197,4 +200,8 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
