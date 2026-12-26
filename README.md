@@ -16,6 +16,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -111,6 +112,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -164,6 +166,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | ------- |
 | [0835-image-overlap](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0835-image-overlap) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Geometry
 |  |
 | ------- |
