@@ -54,6 +54,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [2262-total-appeal-of-a-string](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3871-count-commas-in-range-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -214,4 +216,5 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
