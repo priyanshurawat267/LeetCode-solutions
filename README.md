@@ -229,4 +229,8 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
