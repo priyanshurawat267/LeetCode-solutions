@@ -14,6 +14,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0835-image-overlap](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0835-image-overlap) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1929-concatenation-of-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -223,6 +224,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 ## Simulation
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3894-traffic-signal-color) |
 ## Backtracking
