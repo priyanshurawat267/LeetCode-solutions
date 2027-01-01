@@ -33,6 +33,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -235,4 +236,8 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
