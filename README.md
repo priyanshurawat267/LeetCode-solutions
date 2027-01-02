@@ -53,6 +53,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0017-letter-combinations-of-a-phone-number](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0115-distinct-subsequences](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0940-distinct-subsequences-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -70,6 +71,7 @@ A collection of my LeetCode solutions in Python, covering Data Structures and Al
 | [0013-roman-to-integer](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/priyanshurawat267/LeetCode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
